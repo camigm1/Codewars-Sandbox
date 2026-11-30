@@ -7,3 +7,12 @@
 
 
 /////////////////////////////
+
+function past(h, m, s){
+  const hour = h*3600000;
+  const minute = m*60000;
+  const second = s*1000;
+  return hour+minute+second
+}
+
+past(1,1,1)
