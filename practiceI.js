@@ -8,11 +8,18 @@
 
 /////////////////////////////
 
-function past(h, m, s){
-  const hour = h*3600000;
-  const minute = m*60000;
-  const second = s*1000;
-  return hour+minute+second
+// function past(h, m, s){
+//   const hour = h*3600000;
+//   const minute = m*60000;
+//   const second = s*1000;
+//   return hour+minute+second
+// }
+
+// past(1,1,1)
+//////////////////////////////
+function divisibleByThree(str){
+  const num = str.split('').map(x=> Number(x)).reduce((acc,num)=> acc+num)
+console.log(num%3 === 0? true:false)
 }
 
-past(1,1,1)
+divisibleByThree('88')
