@@ -17,9 +17,23 @@
 
 // past(1,1,1)
 //////////////////////////////
-function divisibleByThree(str){
-  const num = str.split('').map(x=> Number(x)).reduce((acc,num)=> acc+num)
-console.log(num%3 === 0? true:false)
+// function divisibleByThree(str){
+// const num = str.split('').map(x=> Number(x)).reduce((acc,num)=> acc+num)
+// console.log(num%3 === 0? true:false)
+// }
+
+// divisibleByThree('88')
+//////////////////////////////////////
+
+function duplicateEncode(word){
+  const counts= {}
+  const arr = word.toLowerCase().split('')
+  for(const letter of word.toLowerCase()){
+    counts[letter] = (counts[letter] || 0) + 1
+  }
+   const replace = arr.map(x=> { return counts[x]>1? ')':'('
+   }).join('')
+   console.log(replace)
 }
 
-divisibleByThree('88')
+duplicateEncode("CodeWarrior")
