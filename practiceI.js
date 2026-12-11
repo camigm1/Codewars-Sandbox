@@ -25,15 +25,22 @@
 // divisibleByThree('88')
 //////////////////////////////////////
 
-function duplicateEncode(word){
-  const counts= {}
-  const arr = word.toLowerCase().split('')
-  for(const letter of word.toLowerCase()){
-    counts[letter] = (counts[letter] || 0) + 1
-  }
-   const replace = arr.map(x=> { return counts[x]>1? ')':'('
-   }).join('')
-   console.log(replace)
+// function duplicateEncode(word){
+//   const counts= {}
+//   const arr = word.toLowerCase().split('')
+//   for(const letter of word.toLowerCase()){
+//     counts[letter] = (counts[letter] || 0) + 1
+//   }
+//    const replace = arr.map(x=> { return counts[x]>1? ')':'('
+//    }).join('')
+//    console.log(replace)
+// }
+
+// duplicateEncode("CodeWarrior")
+////////////////////////////////
+function DNAtoRNA(dna) {
+  const rna = dna.replaceAll('T','U');
+  console.log(rna)
 }
 
-duplicateEncode("CodeWarrior")
+DNAtoRNA("GACCGCCGCC")
