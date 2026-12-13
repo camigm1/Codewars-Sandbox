@@ -45,15 +45,17 @@
 
 // DNAtoRNA("GACCGCCGCC")
 
-function high(x){
-  const alphabet = {
-    a:1,b:2,c:3,b:4,d:5,e:6,f:7,g:8,h:9,i:10,j:11,k:12,l:13,m:14,n:15,o:16,p:17,q:18,r:19,s:20,t:21,u:22,v:23,w:24,x:25,y:26,z:27
-  }
-  const words = x.toLowerCase().split(' ')
-  for(const char of words.split){
-    console.log(char)
+// function high(x){
+//   const alphabet = {
+//     a:1,b:2,c:3,b:4,d:5,e:6,f:7,g:8,h:9,i:10,j:11,k:12,l:13,m:14,n:15,o:16,p:17,q:18,r:19,s:20,t:21,u:22,v:23,w:24,x:25,y:26,z:27
+//   }
+//   const words = x.toLowerCase().split(' ')
+//   for(const char of words){
     
-  }
-}
+    
+//   }
+// }
 
-high('man i need a taxi up to ubud')
+// high('man i need a taxi up to ubud')
+
+//map it then- reduce - pick the indexOf the highest one- use that index to find the word in original array
