@@ -59,3 +59,22 @@
 // high('man i need a taxi up to ubud')
 
 //map it then- reduce - pick the indexOf the highest one- use that index to find the word in original array
+// function high(s){
+//   let as = s.split(' ').map(s=>[...s].reduce((a,b)=>a+b.charCodeAt(0)-96,0));
+//   return s.split(' ')[as.indexOf(Math.max(...as))];
+// }
+//////////////////////////////////
+function validatePIN (pin) {
+  const nums = '1234567890'.split('')
+  const arr = pin.toLowerCase().split('')
+  const filteredNum = arr.filter(x=> nums.includes(x)).length
+  const arrLength = arr.length
+  if(arrLength === 6 || arrLength === 4){
+    console.log(arrLength === filteredNum)
+  }else{
+    console.log(false)
+  }
+  console.log(arrLength,filteredNum)
+}
+
+validatePIN("-1123")
