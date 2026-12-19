@@ -64,17 +64,29 @@
 //   return s.split(' ')[as.indexOf(Math.max(...as))];
 // }
 //////////////////////////////////
-function validatePIN (pin) {
-  const nums = '1234567890'.split('')
-  const arr = pin.toLowerCase().split('')
-  const filteredNum = arr.filter(x=> nums.includes(x)).length
-  const arrLength = arr.length
-  if(arrLength === 6 || arrLength === 4){
-    console.log(arrLength === filteredNum)
-  }else{
-    console.log(false)
-  }
-  console.log(arrLength,filteredNum)
+// function validatePIN (pin) {
+//   const nums = '1234567890'.split('')
+//   const arr = pin.toLowerCase().split('')
+//   const filteredNum = arr.filter(x=> nums.includes(x)).length
+//   const arrLength = arr.length
+//   if(arrLength === 6 || arrLength === 4){
+//     console.log(arrLength === filteredNum)
+//   }else{
+//     console.log(false)
+//   }
+//   console.log(arrLength,filteredNum)
+// }
+
+// validatePIN("-1123")
+////////////////////////////////
+function hello(name) {
+    if(name === undefined || name ===''){
+     console.log('Hello, World!')
+    }else{
+    const lower = name.toLowerCase()
+    const myName = `${lower[0].toUpperCase()}${lower.slice(1)}`;
+    console.log(`Hello, ${myName}!`)
+    }
 }
 
-validatePIN("-1123")
+hello()
