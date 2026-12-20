@@ -79,14 +79,24 @@
 
 // validatePIN("-1123")
 ////////////////////////////////
-function hello(name) {
-    if(name === undefined || name ===''){
-     console.log('Hello, World!')
-    }else{
-    const lower = name.toLowerCase()
-    const myName = `${lower[0].toUpperCase()}${lower.slice(1)}`;
-    console.log(`Hello, ${myName}!`)
-    }
+// function hello(name) {
+//     if(name === undefined || name ===''){
+//      console.log('Hello, World!')
+//     }else{
+//     const lower = name.toLowerCase()
+//     const myName = `${lower[0].toUpperCase()}${lower.slice(1)}`;
+//     console.log(`Hello, ${myName}!`)
+//     }
+// }
+
+// hello()
+////////////////////////
+function diamond(n){
+  if(n<=0 || n%2===0){
+    console.log("not good")
+  }else{
+    console.log('good')
+  }
 }
 
-hello()
+diamond(3)
